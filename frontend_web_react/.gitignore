@@ -1,0 +1,8 @@
+# Vite specific
+dist/
+dist-ssr/
+*.local
+
+# Environment
+.env
+.env.*

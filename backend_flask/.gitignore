@@ -1,0 +1,7 @@
+# Flask specific
+instance/
+uploads/
+*.db
+
+# Environment
+.env

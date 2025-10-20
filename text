@@ -1,0 +1,37 @@
+
+## 🛠️ Tech Stack
+
+### Backend
+- **Framework**: Flask
+- **Authentication**: JWT
+- **Database**: SQLite
+- **CORS**: Flask-CORS
+
+### Frontend (Web)
+- **Framework**: React 18
+- **Routing**: React Router DOM
+- **HTTP Client**: Axios
+- **Styling**: Tailwind CSS
+- **Build Tool**: Vite
+
+### Mobile
+- **Framework**: Flutter
+- **State Management**: Provider
+- **HTTP Client**: http package
+- **Local Storage**: Shared Preferences
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Python 3.8+
+- Node.js 16+
+- Flutter 3.0+
+
+### 1. Backend Setup
+```bash
+cd backend_flask
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+python init_database.py
+python app.py
